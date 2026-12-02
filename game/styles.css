@@ -1,0 +1,22 @@
+/* Glowroot Garden page frame: deep forest backdrop, the canvas is the game. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #12362c;
+  height: 100%;
+  overflow: hidden;
+}
+#wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+canvas {
+  display: block;
+  width: min(100vw, 160vh);
+  height: min(100vh, 62.5vw);
+  cursor: none;
+  background: #fdf3d8;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.45);
+}
