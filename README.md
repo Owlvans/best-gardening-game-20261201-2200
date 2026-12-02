@@ -1,31 +1,17 @@
-# Emberleaf Garden
+# Glowroot Garden
 
-[![make.fun](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
-[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/owlvans/best-gardening-game-20261201-2200/rank.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
-[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/owlvans/best-gardening-game-20261201-2200/reward.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
+A complete gardening game in the browser: plant five original crops across
+twelve soil beds, water them with the can in hand, feed tired soil with
+compost, and harvest each crop when it turns ripe. Every crop pays off on
+its own schedule — Sproutbean in 2 days, Moonberry in 6 — and the 28-day
+season calendar across the top of the screen shows which crop the current
+season pays double for, so what you plant now is a real choice about what
+the season will reward.
 
-A complete gardening game for the [make.fun best-gardening-game-20261201-2200](https://make.fun/c/best-gardening-game-20261201-2200) bounty: tend twelve beds through four seasons and twenty-eight days. Five original crops ripen on different schedules, water and soil carry between days, and star-season crops pay double — plant for the season, not just today.
+Water and soil health live on every bed and carry between days: a thirsty
+bed stalls, rich soil grows faster, rain waters the whole garden for free.
+Planting, watering and harvesting answer instantly with splashes, sparkles,
+floating coin text and small WebAudio chimes.
 
-## Play
-
-Serve `game/` with any static server (`node serve.ts`, then open http://localhost:8080) and play in a desktop browser. No network requests, no build step.
-
-- Click a seed packet, then a bed, to plant. Click the watering can, then a bed, to water.
-- Click a ripe crop to harvest it. Compost feeds worn-out soil on an empty bed.
-- End Day to turn the season. Rain waters every bed for free; thirsty soil stops growth.
-- Keys: `1–5` seeds · `W` water · `C` compost · `B` buy selected seed · `E` end day · `M` mute.
-
-## Files
-
-- `game/index.html` — the page; `game/src/main.js` — boot and loop
-- `game/src/config.js` — the one palette, seasons, tuning
-- `game/src/crops.js` — the five crops and their growth schedules
-- `game/src/state.js` — game state and the day-turn rules
-- `game/src/plants.js` — how every crop looks at every growth stage
-- `game/src/render.js` — all canvas drawing: garden, calendar, inventory
-- `game/src/input.js` — mouse and keyboard
-- `game/src/audio.js` — synthesised sounds, no audio files
-- `game/src/shots.js` — deterministic screenshot states (`?shot=cover|start|growth|harvest`)
-- `main.ts` — writes `/output` (game, screenshots, dossier) for the grader
-
-Built as an entry for make.fun. MIT licensed.
+Play: `node serve.ts`, open http://localhost:8080, click a seed packet then
+a bed. W/C switch the tool in hand, Space ends the day.
